@@ -1,0 +1,61 @@
+This project contains components under different open-source licenses.
+Please read the following terms carefully.
+
+----------------------------------------------------------------------
+1. WordPress Components — Licensed under GPLv2 or Later
+----------------------------------------------------------------------
+
+Any files, code, assets, or directories derived from, copied from, or
+based on the WordPress project are licensed under the GNU General Public
+License, Version 2 (GPLv2), or (at your option) any later version.
+
+This includes but is not limited to:
+- WordPress core files
+- WordPress themes or theme components derived from WordPress
+- WordPress plugins or plugin components derived from WordPress
+- Any file that links to or uses WordPress APIs in a way that creates a
+  derivative work under the GPL
+
+For the full license text, see:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+----------------------------------------------------------------------
+2. Other Files — Licensed under the MIT License
+----------------------------------------------------------------------
+
+All other parts of this repository that are NOT derived from WordPress
+(e.g., backup scripts, shell scripts, Docker/Compose files such as
+`compose.yaml`, deployment helpers, documentation, and utility tools)
+are licensed under the MIT License, reproduced below:
+
+Copyright (c) 2020 Project:No Wiki No Life
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+“Software”), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----------------------------------------------------------------------
+3. Clarification
+----------------------------------------------------------------------
+
+If a file does not clearly fall into either category above, the licensing
+of that file should be interpreted based on whether it constitutes a
+derivative work of WordPress. Files not derived from WordPress default
+to the MIT License.
+
+----------------------------------------------------------------------
