@@ -127,9 +127,9 @@
                         <div class="row">
 
                             <div class="col s12">
-								<div class="copyright">Copyright © <?php echo date('Y'); ?> <a href="https://ngnl.fandom.com/zh/" target="_blank" title="zh.ngnl-team">游戏人生中文Wiki♙编辑组</a></div>
-								<div class="skin-copyright"><span title="skin">Materialize, designed by <a href="http://mythem.es/" target="_blank" title="myThem.es" class="mythemes">myThem.es</a></span> ♟ <span title="local theme">NgnlTheme, designed by zh.ngnl-team.</span></div>
-								<div class="beian-description">ICP网站备案/许可证号: <a href="http://beian.miit.gov.cn/publish/query/indexFirst.action" target="_blank">鄂ICP备18025860号-2</a></div>
+								<div class="copyright">Copyright © <?php echo date('Y'); ?> <a href="https://www.ngnl.wiki/" target="_blank" title="zh.ngnl-team">游戏人生中文 wiki ♟ 编辑组</a></div>
+								<div class="skin-copyright"><span title="skin">Materialize, designed by <a href="http://mythem.es/" target="_blank" title="myThem.es" class="mythemes">myThem.es</a></span> ♙ <span title="local theme">NgnlTheme, designed by zh.ngnl-team.</span></div>
+								<!-- <div class="beian-description">ICP网站备案/许可证号: <a href="http://beian.miit.gov.cn/publish/query/indexFirst.action" target="_blank">xxx</a></div> -->
                             </div>
 
                         </div>
