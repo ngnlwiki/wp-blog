@@ -36,5 +36,5 @@
 <script async src="https://cdn.bootcss.com/ssi-modal/1.0.28/js/ssi-modal.min.js"></script> -->
 <!-- Common statics -->
 <!-- <link href="https://common.epb.wiki/css/ssi-modal-ooui-skin" rel="stylesheet"> -->
-<link rel="stylesheet" href="https://common.wjghj.cn/css/ngnlwiki.cn/blog">
+<link rel="stylesheet" href="https://common.epb.wiki/load.php?modules=wiki:MediaWiki:Css-ngnlwiki.cn/blog.css&only=styles">
 <!-- <script async src="https://common.epb.wiki/js/ngnlwiki.cn/blog"></script> -->
